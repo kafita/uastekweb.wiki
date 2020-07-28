@@ -55,6 +55,7 @@
      ### Lalu Koneksikan ke database dan koneksi kan dgn res=api yang sudah dibuat waktu itu
 lalu testingg.. 
 
+![image](https://user-images.githubusercontent.com/62319394/88667294-5fc7da80-d10b-11ea-9c5d-1d31a8d57f31.png)
 
 
 
